@@ -1,6 +1,8 @@
 
-# T-Pot - T-mobile honeypot
-http://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html#concept
+# Other honeypots
+ * T-pot http://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html#concept
+ * https://www.bro.org/
+ * https://github.com/honeytrap
 
 
 # VPN user portal
